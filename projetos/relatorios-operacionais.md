@@ -1,19 +1,19 @@
 # Relatórios Operacionais Automatizados
 
-Dashboards, indicadores e notificações automáticas via webhook a partir de bases operacionais em planilhas.
+**Problema:** indicador operacional coletado na mão chega tarde e errado: planilha copiada, fórmula que quebra quando o contador reinicia, aviso que depende de alguém lembrar de mandar.
 
-**Stack:** Google Sheets, Apps Script, webhooks
-**Status (dez/2026):** Automações em uso interno
+**Solução:** camada de automação sobre planilhas operacionais — modelo genérico de controle de rotinas (planos e matrizes semanais por área, resumos, pendências e dashboard), dashboards de cobertura/pendências, geração automática de documentos de registro e notificações por webhook/agenda, com fórmulas defensivas (ex.: consumo calculado tratando reinício de contador, sem célula negativa).
 
-## Contexto
+**Stack:** Google Sheets, Google Apps Script, webhooks, HTML/JavaScript para painéis.
 
-Indicador certo, na hora certa, sem coleta manual.
+**Resultado / status honesto (dez/2026):**
+- Modelo genérico de rotinas validado em planilha de exemplo: estrutura completa com fórmulas e validações recalculando corretamente.
+- Automações de relatório e notificação em uso interno, iteradas a partir de operação real.
+- Limites declarados: exemplos públicos usam dados fictícios; nenhum indicador de operação real é exposto.
 
-## Próximos passos
-
-- [ ] Publicar versão demonstrável com dados fictícios
-- [ ] Adicionar capturas de tela / GIF de uso
-- [ ] Documentar arquitetura e decisões
+**Próximos passos:**
+- [ ] Publicar o modelo genérico de rotinas como template demonstrável
+- [ ] Demo de dashboard com dados sintéticos
 
 ---
 [← Voltar ao portfólio](../README.md)

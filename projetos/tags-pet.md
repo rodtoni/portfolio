@@ -1,19 +1,20 @@
 # Tags Inteligentes Pet (QR Code / NFC)
 
-Tag de identificação para pets: quem encontra o animal escaneia o QR Code ou aproxima o NFC, o tutor recebe alerta automático com geolocalização por e-mail e o contato rápido via WhatsApp fica disponível na página da tag.
+**Problema:** pet perdido depende de plaquinha com telefone legível e de quem encontra ter iniciativa. Tutor precisa ser avisado rápido, com contexto do animal (foto, idade, raça, vacinação, observações).
 
-**Stack:** Google Apps Script, Google Sheets, HTML
-**Status (dez/2026):** Em desenvolvimento
+**Solução:** tag física com QR Code/NFC que abre o perfil público do pet; área privada do tutor com login; base estruturada em planilha (pets, modelos de mensagem e logs); gerador de tags que renderiza o QR no navegador, sem enviar o conteúdo a serviço externo.
 
-## Contexto
+**Stack:** Google Apps Script (Web App), Google Sheets, HTML/CSS/JS, impressão 3D para a tag física.
 
-Produto próprio com potencial comercial (RFVoxel): tag física impressa em 3D + serviço digital de alerta.
+**Resultado / status honesto (dez/2026):**
+- Web App publicado (versão 5) com página de perfil do pet; carregamento de foto confirmado e uso relatado como funcional.
+- Gerador de tags criado na planilha: ID da tag → QR/layout → nome do pet.
+- Ainda pendente: validação completa do painel do tutor (login válido/inválido), modelo físico da tag impresso e testado, e decisão de arquitetura para escalar (e-mail transacional, autenticação e hospedagem dedicados quando o volume justificar).
 
-## Próximos passos
-
-- [ ] Publicar versão demonstrável com dados fictícios
-- [ ] Adicionar capturas de tela / GIF de uso
-- [ ] Documentar arquitetura e decisões
+**Próximos passos:**
+- [ ] Validar fluxo completo tutor/pet com dados fictícios e publicar demo
+- [ ] Imprimir e testar a tag física (legibilidade do QR, NFC, resistência)
+- [ ] Separar autenticação e e-mail transacional antes de abrir para mais tutores
 
 ---
 [← Voltar ao portfólio](../README.md)
